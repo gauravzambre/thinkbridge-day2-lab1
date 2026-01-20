@@ -1,36 +1,35 @@
 # Web Playground
 
-This repository is created as part of training tasks to practice VS Code fundamentals, Git basics, and semantic HTML structure.
+This repository is created as part of training exercises to practice VS Code fundamentals, Git basics, and semantic HTML structure using best practices.
 
 ---
 
-## Session 1: VS Code Fundamentals + Extensions
+## Session 1: VS Code Fundamentals and Extensions
 
-### Installed VS Code Extensions
+### Installed Extensions
 
 - Prettier
 - Live Server
 - ESLint
 
-### Configuration
+### Configuration Details
 
-- Prettier configured as the default formatter
-- Format on save enabled using VS Code workspace settings
+- Prettier configured as the default code formatter
+- Format on Save enabled using VS Code workspace settings
 
 ---
 
 ## Session 2: Git Basics – Local Workflow
 
-### Repository Details
+### Repository Setup
 
-- Repository Name: web-playground
-- Git initialized locally
-- Default branch set to `main`
-- `.gitignore` file added
+- Repository initialized locally using Git
+- Default branch configured as `main`
+- `.gitignore` file added to manage ignored files
 
 ### Commit Convention
 
-This project follows Conventional Commits guidelines:  
+This repository follows **Conventional Commits** guidelines for clear and meaningful commit history:  
 https://www.conventionalcommits.org/
 
 ---
@@ -50,11 +49,11 @@ https://www.conventionalcommits.org/
 ### Validation
 
 - HTML validated using the W3C HTML Validator
-- Validation screenshot added to the repository
+- Validation result screenshot included in the repository
 
 ---
 
-## Resources
+## Learning Resources
 
 - MDN HTML Guide
 - MDN HTML Elements Reference
