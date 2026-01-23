@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <h1>Hello, Im Associate Software Enginner </h1>
+    <butto class="btn" onclick=ChangeText()> Click here to change text</butto>
+</body>
+<script>
+function ChangeText() {
+  const heading = document.querySelector("h1");
+
+  if (heading.innerText === "Acheive your goals with ThinkBridge") {
+    heading.innerText = "Welcome to ThinkBridge";
+  } else {
+    heading.innerText = "Acheive your goals with ThinkBridge";
+  }
+}
+</script>
+
+</html>
